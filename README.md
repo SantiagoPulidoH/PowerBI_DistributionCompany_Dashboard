@@ -1,4 +1,4 @@
-# Power BI Dashboard — Análisis Estratégico 2025 (Distribución LATAM en Australia)
+# 📊 Power BI Dashboard — Análisis Estratégico 2025 (Distribución LATAM en Australia)
 
 ![Cover](assets/cover.png)
 

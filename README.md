@@ -58,9 +58,9 @@ Este proyecto **no usa datos reales**.
 No se publica “Publish to web” para evitar exposición innecesaria y porque esta demo está pensada como repositorio técnico.
 
 ## Author
-Santiago Pulido  
-- LinkedIn: [pon tu link]
-- Email: [pon tu email]
+Santiago Pulido Hurtado  
+- LinkedIn: www.linkedin.com/in/santiagopulidohurtado97
+- Email: santiagopulidohurtado97@gmail.com
 
 ---
 
